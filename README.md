@@ -22,5 +22,4 @@ Jika ada lirik yang memiliki hak cipta, hak cipta tetap menjadi milik pencipta, 
 
 🎼 Keep the music, keep the memories.
 
-by R Dev
 © 2026 R Dev
